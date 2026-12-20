@@ -1,0 +1,511 @@
+{
+ "routes": [
+  {
+   "name": "宁々",
+   "chapters": [
+    {
+     "label": "[CHAPTER 5-1]",
+     "page": 9828
+    },
+    {
+     "label": "[CHAPTER 5-2]",
+     "page": 10392
+    },
+    {
+     "label": "[CHAPTER 5-3]",
+     "page": 10943
+    },
+    {
+     "label": "[CHAPTER 5-7]",
+     "page": 12486
+    },
+    {
+     "label": "[CHAPTER 6-1]",
+     "page": 13784
+    },
+    {
+     "label": "[CHAPTER 6-4]",
+     "page": 14489
+    },
+    {
+     "label": "[CHAPTER 6-6]",
+     "page": 15208
+    },
+    {
+     "label": "[CHAPTER 7-1]",
+     "page": 15603
+    },
+    {
+     "label": "[CHAPTER 7-4]",
+     "page": 16258
+    }
+   ],
+   "afterstory": 52728
+  },
+  {
+   "name": "restart",
+   "chapters": [
+    {
+     "label": "[CHAPTER 0-0]",
+     "page": 16797
+    },
+    {
+     "label": "[CHAPTER 1-1]",
+     "page": 17153
+    },
+    {
+     "label": "[CHAPTER 2-1]",
+     "page": 18065
+    },
+    {
+     "label": "[CHAPTER 2-5]",
+     "page": 19326
+    },
+    {
+     "label": "[CHAPTER 2-11]",
+     "page": 20533
+    },
+    {
+     "label": "[CHAPTER 3-5]",
+     "page": 21178
+    },
+    {
+     "label": "[Epilogue]",
+     "page": 22105
+    }
+   ],
+   "afterstory": null
+  },
+  {
+   "name": "めぐる",
+   "chapters": [
+    {
+     "label": "[CHAPTER 4-8]",
+     "page": 22316
+    },
+    {
+     "label": "[CHAPTER 5-1]",
+     "page": 22568
+    },
+    {
+     "label": "[CHAPTER 5-2]",
+     "page": 22834
+    },
+    {
+     "label": "[CHAPTER 6-1]",
+     "page": 23632
+    },
+    {
+     "label": "[CHAPTER 6-2]",
+     "page": 24015
+    },
+    {
+     "label": "[CHAPTER 6-3]",
+     "page": 24543
+    },
+    {
+     "label": "[CHAPTER 7-1]",
+     "page": 25211
+    },
+    {
+     "label": "[CHAPTER 7-2]",
+     "page": 25489
+    },
+    {
+     "label": "[CHAPTER 7-3]",
+     "page": 25757
+    },
+    {
+     "label": "[CHAPTER 7-5]",
+     "page": 26128
+    },
+    {
+     "label": "[CHAPTER 8-1]",
+     "page": 26509
+    },
+    {
+     "label": "[CHAPTER 8-2]",
+     "page": 26817
+    },
+    {
+     "label": "[CHAPTER 8-6]",
+     "page": 27252
+    },
+    {
+     "label": "[CHAPTER 8-7]",
+     "page": 27569
+    },
+    {
+     "label": "[CHAPTER 9-1]",
+     "page": 28293
+    },
+    {
+     "label": "[CHAPTER 9-2]",
+     "page": 29067
+    },
+    {
+     "label": "[CHAPTER 9-4]",
+     "page": 29779
+    },
+    {
+     "label": "[Epilogue]",
+     "page": 30765
+    },
+    {
+     "label": "[After Story]",
+     "page": 30913
+    }
+   ],
+   "afterstory": 30913
+  },
+  {
+   "name": "紬",
+   "chapters": [
+    {
+     "label": "[CHAPTER 5-1]",
+     "page": 31493
+    },
+    {
+     "label": "[CHAPTER 5-2]",
+     "page": 31966
+    },
+    {
+     "label": "[CHAPTER 5-3]",
+     "page": 32562
+    },
+    {
+     "label": "[CHAPTER 5-4]",
+     "page": 33104
+    },
+    {
+     "label": "[CHAPTER 5-5]",
+     "page": 33609
+    },
+    {
+     "label": "[CHAPTER 6-1]",
+     "page": 34094
+    },
+    {
+     "label": "[CHAPTER 6-2]",
+     "page": 34457
+    },
+    {
+     "label": "[CHAPTER 6-3]",
+     "page": 34783
+    },
+    {
+     "label": "[CHAPTER 6-4]",
+     "page": 35034
+    },
+    {
+     "label": "[CHAPTER 6-5]",
+     "page": 35386
+    },
+    {
+     "label": "[CHAPTER 7-1]",
+     "page": 35621
+    },
+    {
+     "label": "[CHAPTER 7-4]",
+     "page": 36502
+    },
+    {
+     "label": "[CHAPTER 7-5]",
+     "page": 36763
+    },
+    {
+     "label": "[CHAPTER 8-1]",
+     "page": 37496
+    },
+    {
+     "label": "[CHAPTER 8-2]",
+     "page": 37753
+    },
+    {
+     "label": "[CHAPTER 8-5]",
+     "page": 38349
+    },
+    {
+     "label": "[CHAPTER 8-6]",
+     "page": 38431
+    },
+    {
+     "label": "[CHAPTER 8-6]",
+     "page": 38742
+    },
+    {
+     "label": "[CHAPTER 8-7]",
+     "page": 38935
+    },
+    {
+     "label": "[Epilogue]",
+     "page": 39377
+    },
+    {
+     "label": "[After Story]",
+     "page": 39501
+    }
+   ],
+   "afterstory": 39501
+  },
+  {
+   "name": "憧子",
+   "chapters": [
+    {
+     "label": "[CHAPTER 5-1]",
+     "page": 39980
+    },
+    {
+     "label": "[CHAPTER 5-4]",
+     "page": 40764
+    },
+    {
+     "label": "[CHAPTER 6-1]",
+     "page": 41347
+    },
+    {
+     "label": "[CHAPTER 6-3]",
+     "page": 41994
+    },
+    {
+     "label": "[CHAPTER 6-5]",
+     "page": 42886
+    },
+    {
+     "label": "[CHAPTER 7-1]",
+     "page": 44098
+    },
+    {
+     "label": "[CHAPTER 7-2]",
+     "page": 44464
+    },
+    {
+     "label": "[CHAPTER 8-1]",
+     "page": 46136
+    },
+    {
+     "label": "[CHAPTER 8-4]",
+     "page": 46946
+    },
+    {
+     "label": "[Epilogue]",
+     "page": 47941
+    },
+    {
+     "label": "[After Story]",
+     "page": 48033
+    }
+   ],
+   "afterstory": 48033
+  },
+  {
+   "name": "和奏",
+   "chapters": [
+    {
+     "label": "[CHAPTER 4-5]",
+     "page": 48592
+    },
+    {
+     "label": "[CHAPTER 4-6]",
+     "page": 48820
+    },
+    {
+     "label": "[CHAPTER 5-1]",
+     "page": 49063
+    },
+    {
+     "label": "[CHAPTER 5-3]",
+     "page": 49445
+    },
+    {
+     "label": "[CHAPTER 5-4]",
+     "page": 49909
+    },
+    {
+     "label": "[CHAPTER 6-1]",
+     "page": 50336
+    },
+    {
+     "label": "[CHAPTER 6-2]",
+     "page": 50774
+    },
+    {
+     "label": "[Epilogue]",
+     "page": 52115
+    },
+    {
+     "label": "[After Story]",
+     "page": 52191
+    }
+   ],
+   "afterstory": 52191
+  }
+ ],
+ "common": {
+  "files": [
+   "001.共通－オナニーマスター",
+   "002.共通－欠片吸収",
+   "003.共通－心の穴",
+   "004.共通－今後もよろしく",
+   "005.共通－因幡めぐる",
+   "006.共通－合コンテク",
+   "007.共通－めぐるのその後",
+   "008.共通－デート依頼",
+   "009.共通－休日デート",
+   "010.共通－転入生",
+   "011.共通－先輩の悩み",
+   "012.共通－魔女",
+   "013.共通－キマシタワ",
+   "014.共通－失恋",
+   "015.共通－釣り",
+   "016.共通－廃部",
+   "017.共通－勉強会",
+   "018.共通－パーティー準備",
+   "019.共通－パーティ",
+   "020.共通－パーティーめぐる",
+   "020.共通－パーティー紬",
+   "020.共通－パーティ寧々",
+   "020.共通－パーティ憧子"
+  ],
+  "chapters": [
+   {
+    "file": "001.共通－オナニーマスター",
+    "title": "[CHAPTER 1-1]",
+    "page": 1,
+    "date": false
+   },
+   {
+    "file": "002.共通－欠片吸収",
+    "title": "[CHAPTER 1-4]",
+    "page": 637,
+    "date": false
+   },
+   {
+    "file": "003.共通－心の穴",
+    "title": "[CHAPTER 1-5]",
+    "page": 1303,
+    "date": false
+   },
+   {
+    "file": "004.共通－今後もよろしく",
+    "title": "[CHAPTER 1-6]",
+    "page": 1826,
+    "date": false
+   },
+   {
+    "file": "005.共通－因幡めぐる",
+    "title": "[CHAPTER 2-1]",
+    "page": 1910,
+    "date": false
+   },
+   {
+    "file": "006.共通－合コンテク",
+    "title": "[CHAPTER 2-2]",
+    "page": 2597,
+    "date": false
+   },
+   {
+    "file": "007.共通－めぐるのその後",
+    "title": "[CHAPTER 2-3]",
+    "page": 3115,
+    "date": false
+   },
+   {
+    "file": "008.共通－デート依頼",
+    "title": "[CHAPTER 3-1]",
+    "page": 3368,
+    "date": false
+   },
+   {
+    "file": "009.共通－休日デート",
+    "title": "[CHAPTER 3-2]",
+    "page": 3748,
+    "date": false
+   },
+   {
+    "file": "010.共通－転入生",
+    "title": "[CHAPTER 3-3]",
+    "page": 4441,
+    "date": false
+   },
+   {
+    "file": "011.共通－先輩の悩み",
+    "title": "[CHAPTER 3-4]",
+    "page": 5132,
+    "date": false
+   },
+   {
+    "file": "012.共通－魔女",
+    "title": "[CHAPTER 3-5]",
+    "page": 5588,
+    "date": false
+   },
+   {
+    "file": "013.共通－キマシタワ",
+    "title": "[CHAPTER 3-6]",
+    "page": 6030,
+    "date": false
+   },
+   {
+    "file": "014.共通－失恋",
+    "title": "[CHAPTER 3-7]",
+    "page": 6413,
+    "date": false
+   },
+   {
+    "file": "015.共通－釣り",
+    "title": "[CHAPTER 3-8]",
+    "page": 6743,
+    "date": false
+   },
+   {
+    "file": "016.共通－廃部",
+    "title": "[CHAPTER 4-1]",
+    "page": 7197,
+    "date": false
+   },
+   {
+    "file": "017.共通－勉強会",
+    "title": "[CHAPTER 4-2]",
+    "page": 7583,
+    "date": false
+   },
+   {
+    "file": "018.共通－パーティー準備",
+    "title": "[CHAPTER 4-3]",
+    "page": 8102,
+    "date": false
+   },
+   {
+    "file": "019.共通－パーティ",
+    "title": "[CHAPTER 4-7]",
+    "page": 8764,
+    "date": false
+   },
+   {
+    "file": "020.共通－パーティーめぐる",
+    "title": "[CHAPTER 4-8]",
+    "page": 9267,
+    "date": false
+   },
+   {
+    "file": "020.共通－パーティー紬",
+    "title": "[CHAPTER 4-8]",
+    "page": 9381,
+    "date": false
+   },
+   {
+    "file": "020.共通－パーティ寧々",
+    "title": "[CHAPTER 4-8]",
+    "page": 9516,
+    "date": false
+   },
+   {
+    "file": "020.共通－パーティ憧子",
+    "title": "[CHAPTER 4-8]",
+    "page": 9718,
+    "date": false
+   }
+  ]
+ }
+}
